@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-CUAA080723MVZRLDA0
+CUAA080723MVZRLDA0
